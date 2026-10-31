@@ -5,16 +5,16 @@
 
 
 const SITE_CONFIG = {
-    name: "NazSite", //Your business or website name. Appears in the header and footer
-    tagline: "Give Some Time To You", //A short slogan shown under the name
+    name: "LiveOn", //Your business or website name. Appears in the header and footer
+    tagline: "Live your own journey", //A short slogan shown under the name
    
      //Your contact details, shown on the Contact page and in the footer
 
     contact: { 
-        email: "Nazsite@example.com", //The email address visitors see
+        email: "hello@example.com", //The email address visitors see
         phone: "+91 00000 00000", //Include the country code, for example +91
         whatsapp: "", // Leave empty if you don’t use WhatsApp.
-        address: "Mumbai, Maharashtra, India" //Your business address
+        address: "Your City, Your State, Your Country" //Your business address
     },
 
     //Full link to each profile. Leave # if you don’t have one
