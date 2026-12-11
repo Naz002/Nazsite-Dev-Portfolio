@@ -365,6 +365,6 @@ After uploading, open your website address and check every page. Click the links
 
 ## 13. Support
 
-Need help? Email: **nazsite7@gmail.com**
+Need help? Email: **nazsite002@gmail.com**
 
 Please tell us which page you are on, which browser you use, and what you expected to happen. A screenshot helps a lot.

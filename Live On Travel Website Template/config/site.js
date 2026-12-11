@@ -29,7 +29,7 @@ const SITE_CONFIG = {
      //Contact form settings (see README section 9)
     form: {
         endpoint: "", //Paste https://api.web3forms.com/submit here
-        AccessKey:"" //Paste your Web3Forms key here
+        accessKey:"" //Paste your Web3Forms key here
 
     },
 
